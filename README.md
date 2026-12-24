@@ -28,4 +28,4 @@ R · Stata · ArcGIS · Figma · Microsoft Office
 Hindi · Nepali · Maithili
 
 ## Contact
-sharma7@unlv.nevada.edu 
+sharma7@unlv.nevada.edu · [LinkedIn](https://www.linkedin.com/in/5063-ashish)
