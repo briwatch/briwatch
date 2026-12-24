@@ -1,16 +1,31 @@
-## Hi there 👋
+# Ashish Sharma
 
-<!--
-**briwatch/briwatch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD student in Political Science at the University of Nevada, Las Vegas, working in international relations and comparative politics. I study China's Belt and Road Initiative, development finance, and democracy in the Global South.
 
-Here are some ideas to get you started:
+## Research interests
+China · Belt and Road Initiative · development aid · Global South · democracy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Dissertation
+*The Political Economy of China's Official Development Finance: Allocation, Competition and Institutional Consequences*
+Committee: Andrew Lugg (chair), Christian Jensen, Jared Oestman, Tirth Bhatta
+
+## Works in progress
+- **Bilateral Authoritarianism: China's Belt and Road Initiative and the Erosion of Opposition Party Autonomy.** Accepted for presentation, 19th Annual Conference on the Political Economy of International Organization (PEIO), 2027.
+- **A Change in Management: Leadership Turnover, Constituency Changes, and Rivalries** (with Mohammed Abdallah). Being revised for submission.
+- **Divergent Adaptation: How the Belt and Road Initiative Reshaped Bilateral and Multilateral Development Finance.** Working paper.
+- **Death and Democracy** (with Damian Boldt and Devin Raszinski). In preparation.
+
+## Education
+- PhD, Political Science, University of Nevada, Las Vegas (2024 to present)
+- MA, International Relations, South Asian University, New Delhi (2022)
+- Ashoka Scholars Program (International Relations), Ashoka University (2019)
+- BA (Hons.), Economics, Ashoka University (2018)
+
+## Tools
+R · Stata · Figma · Microsoft Office
+
+## Foreign Languages
+Hindi · Nepali · Maithili
+
+## Contact
+sharma7@unlv.nevada.edu · [CV (PDF)](Ashish-Sharma-CV.pdf)
