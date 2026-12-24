@@ -1,6 +1,6 @@
 # Ashish Sharma [(CV)](Ashish-Sharma-CV.pdf)
 
-PhD Candidate in Political Science at the University of Nevada, Las Vegas, working in international relations and comparative politics. I study China's Belt and Road Initiative, development finance, and democracy in the Global South.
+PhD Candidate in Political Science at the University of Nevada, Las Vegas (UNLV), working in international relations and comparative politics. I study China's Belt and Road Initiative, development finance, and democracy in the Global South.
 
 ## Research interests
 China · Belt and Road Initiative · development aid · Global South · democracy
