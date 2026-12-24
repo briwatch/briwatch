@@ -22,10 +22,10 @@ Committee: Andrew Lugg (chair), Christian Jensen, Jared Oestman, Tirth Bhatta
 - BA (Hons.), Economics, Ashoka University (2018)
 
 ## Tools
-R · Stata · Figma · Microsoft Office
+R · Stata · ArcGIS ·Figma · Microsoft Office
 
 ## Foreign Languages
 Hindi · Nepali · Maithili
 
 ## Contact
-sharma7@unlv.nevada.edu · 
+sharma7@unlv.nevada.edu 
