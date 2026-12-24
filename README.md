@@ -7,7 +7,6 @@ China · Belt and Road Initiative · development aid · Global South · democrac
 
 ## Dissertation
 *The Political Economy of China's Official Development Finance: Allocation, Competition and Institutional Consequences.*
-
 Committee: Andrew Lugg (chair), Christian Jensen, Jared Oestman, Tirth Bhatta
 
 ## Works in progress
