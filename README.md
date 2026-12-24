@@ -6,8 +6,7 @@ PhD Candidate in Political Science at the University of Nevada, Las Vegas, worki
 China · Belt and Road Initiative · development aid · Global South · democracy
 
 ## Dissertation
-*The Political Economy of China's Official Development Finance.*
-Committee: Andrew Lugg (chair), Christian Jensen, Jared Oestman, Tirth Bhatta
+*The Political Economy of China's Official Development Finance.*  Committee: Andrew Lugg (chair), Christian Jensen, Jared Oestman, Tirth Bhatta
 
 ## Works in progress
 - **Bilateral Authoritarianism: China's Belt and Road Initiative and the Erosion of Opposition Party Autonomy.** *Accepted for presentation, 19th Annual Conference on the Political Economy of International Organization (PEIO), 2027.*
